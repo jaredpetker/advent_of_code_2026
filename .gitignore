@@ -1,0 +1,6 @@
+/target
+.idea
+
+# Puzzle inputs and local samples live next to each day and stay untracked.
+src/bin/**/input
+src/bin/**/sample
